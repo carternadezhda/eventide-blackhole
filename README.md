@@ -62,3 +62,4 @@ Adopt one habit from day one: put a High Cut around 6 kHz before you touch anyth
 Eventide Blackhole is a trademark of Eventide Inc. This page is an independent write-up and is not affiliated with or endorsed by Eventide. Plugin behaviour and available formats may differ between versions.
 
 <!-- m:38530e7719 -->
+
